@@ -1,11 +1,11 @@
 {
-  "version": "0.2.2",
-  "notes": "새 메뉴 책자 아이콘 적용",
-  "pub_date": "2026-11-07T07:03:38Z",
+  "version": "0.2.3",
+  "notes": "디자인 개선 및 버그 수정",
+  "pub_date": "2026-12-14T02:37:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUXBHK1h2QzdKbmhPYnlSZWdBaFVXWVJZTzg3Z0tXM2hoT0pnVnlBRk5yblZNaWFuU1RmNUJHL3lZQjZQQ0VPdkRWOHpWMXFVb2dPSlMzWkQ1ZVlNTFIvcXdLMkk1SXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MDM1MDE4CWZpbGU6QmFiYmFyLTAuMi4yLXdpbmRvd3MteDY0LXNldHVwLmV4ZQpHVlpOckd6aHNiMCthaDBvc3VNclArNTZGTHJBNXFSeDNpM2swekVwQ0dkVUZQeXJOSVU3MVRjc2cyemlEWUpmRUpVU21Wa0FBRlBmL0ZzT2JmcjlBUT09Cg==",
-      "url": "https://github.com/beaulowo/Babbar/releases/download/v0.2.2/Babbar-0.2.2-windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUXBHK1h2QzdKbm1Ocmc1YnlBZm1OQmVlR1VneEFNSXIrbUpCQVM1Q1FYZUkyeWkzbnNjWUdBTGVkbkFNNGZjcHRIeDdlakpzbzFyTUI3b1VLV1BKQmxEaUFSOGJESndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjE1ODQzCWZpbGU6QmFiYmFyLTAuMi4zLXdpbmRvd3MteDY0LXNldHVwLmV4ZQptcCt5L0JEYTVzbU5iOXB0aFg2VjhpRXpDSGx1NWFTeG0zY0pTamovRmVqV3RZRzFRT21nNnNoQldDSmNKT3ZndUp1aHQvRndsOXFhZzFiNXI0UVZEZz09Cg==",
+      "url": "https://github.com/beaulowo/Babbar/releases/download/v0.2.3/Babbar-0.2.3-windows-x64-setup.exe"
     }
   }
 }
